@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [Kopicat](https://kopi.cat/) - Non-custodial social copy-trading interface on Hyperliquid: one-tap Tail/Fade, automated copy trading with drawdown stops and leverage caps, plus Main Perps, HIP-3 equities/commodities, Spot, and HIP-4 binary outcomes.
 
 ## Contribute
 
