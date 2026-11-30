@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [chaotic.markets](https://www.chaotic.markets/hyperliquid) - Buy a basket of xStocks on Hyperliquid spot in one click from your own wallet: every leg is capped at 1% over the best ask and sent as one signed batch. Zero platform fee, non-custodial.
 
 ## Contribute
 
