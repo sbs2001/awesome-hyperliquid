@@ -52,6 +52,8 @@
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
 
+- [RektCheck](https://roastmytrade.com/) - Free read-only Hyperliquid wallet auditor for 7D/30D PnL curves, win rate, revenge trades, fee comparisons vs CEXs, and Telegram/Discord whale alerts.
+
 ### X/Twitter Accounts
 
 - [Omnia.hl](https://x.com/0xOmnia)
