@@ -48,6 +48,8 @@
 
 - [PerpLedger](https://swarm-t3.github.io/perpledger/) - Yearly realized PnL, fees and funding for any address, plus a Koinly-ready tax CSV (perps, funding, spot, transfers). Runs in the browser on the public API.
 
+- [Huginai](https://huginai.com/) - Hourly Hyperliquid funding record for HYPE, NEAR and LDO from a public paper funding-carry test, with its cost model, promotion gate and 7-day funding-floor kill rule.
+
 - [TrueHold](https://www.truehold.xyz/track/hyperliquid) - Portfolio tracker that reads Hyperliquid positions and P&L by wallet address, next to other wallets and exchange accounts.
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
