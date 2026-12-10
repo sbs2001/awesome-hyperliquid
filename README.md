@@ -76,6 +76,8 @@
 - [Vextorium](https://vextorium.com) - Pay-per-call Hyperliquid data for bots and AI agents: liquidation map of large accounts, whale positions, funding history, basis, vaults and markets, paid per call in USDC via x402 (no API key). Open-source Python client with a freqtrade helper: [vextorium-python](https://github.com/bru1noia/vextorium-python).
 
 - [hl-builder-fees](https://github.com/Floatout/hl-builder-fees) - Zero-dependency TypeScript library for builder code fee math: `f` unit conversions, per-product caps (perps, spot, HIP-3, HIP-4), asset id classification, exact BigInt fee and split calculations. MIT, on npm.
+- [JENSEN HyperEVM RPC](https://jensen.meme/rpc) - Dedicated HyperEVM (Chain 999) JSON-RPC endpoints billed via 1-tx USDC with eth_bigBlockGasPrice and 5k-block eth_getLogs.
+- [hyperevm-rpc-starter](https://github.com/AgenticLabs-Ltd/hyperevm-rpc-starter) - Open-source TypeScript (viem) and Foundry starter kit for HyperEVM Chain 999 RPC benchmarking and chunked eth_getLogs.
 
 ### Projects
 - [Rage](https://www.rage.trade/)
