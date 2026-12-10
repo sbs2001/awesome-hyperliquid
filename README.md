@@ -52,6 +52,8 @@
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
 
+- [Chain Almanac](https://chainalmanac.com/tools/builders) - Hyperliquid builder-code revenue by interface, and hourly funding on Hyperliquid, Binance and Bybit with per-asset history. Free CSV downloads, method published.
+
 ### X/Twitter Accounts
 
 - [Omnia.hl](https://x.com/0xOmnia)
