@@ -52,6 +52,8 @@
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
 
+- [Deep Blue Alpha](https://deepbluealpha.io/derivatives/hyperliquid) - Hyperliquid whale positions: the largest open longs and shorts by account, closed-trade track records, and the long/short split of top traders by 30-day profit. Free to browse, no signup.
+
 ### X/Twitter Accounts
 
 - [Omnia.hl](https://x.com/0xOmnia)
