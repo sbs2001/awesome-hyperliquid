@@ -87,7 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
-- [Slay Predict](https://www.slay.money/) - Trade Hyperliquid HIP-4 and Polymarket prediction markets in one app; for events listed on both, Slay compares the two order books before routing your order. 0.15% fee, free to buy on Hyperliquid, plus a REST API and MCP server for agents.
+- [Slay Money](https://www.slay.money/) - Trade Hyperliquid HIP-4 and Polymarket prediction markets in one app; for events listed on both, Slay compares the two order books before routing your order. 0.15% fee, free to buy on Hyperliquid, plus a REST API and MCP server for agents.
 
 ## Contribute
 
