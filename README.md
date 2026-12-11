@@ -68,6 +68,8 @@
 
 - [Bitquery Hyperliquid API](https://docs.bitquery.io/docs/perpetuals/hyperliquid) - GraphQL and WebSocket API for Hyperliquid core, serving the book at **L3 (market-by-order)**: every order delta carries its own order id and the wallet address that placed it, market-wide and at unlimited depth. Also covers trades, OHLCV candles, liquidations, funding, positions, leverage, TWAPs, mark prices and signed actions. The same query runs as a historical query or a real-time subscription.
 
+- [Hydromancer](https://hydromancer.xyz/) - Data and infrastructure platform for the Hyperliquid ecosystem: REST APIs, real-time WebSocket feeds, L2 and L4 orderbook streaming, node peering, a free Hyperliquid Explorer (350+ perp markets, builders, HIP-3 DEXes, HIP-4 markets, validators, stablecoins), and [Reservoir](https://hydromancer.xyz/hyperliquid-historical-data) (free public S3/Hugging Face historical archive of tick-level fills since July 2025, 1-second candles, and 1-minute L2 order books).
+
 - [Hyperliquid REST API Wrapper](https://hyperliquid-api-deploy.vercel.app) — Free REST API wrapper for Hyperliquid market data. Simple GET endpoints for 275+ perp prices, L2 orderbooks, OHLCV candles, funding rates, and account data. No API key needed for free tier (100 req/day). Docs + live demo at the link.
 - [HyperEVM eth_getLogs backfill](https://github.com/blockvectra/hyperevm-getlogs-backfill) - Runnable Node script that splits HyperEVM `eth_getLogs` backfills into chunks sized to the RPC's block-range limit, with a 30-day call-count model.
 
