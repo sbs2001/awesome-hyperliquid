@@ -52,6 +52,8 @@
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
 
+- [Kabal Whales](https://t.me/kabalwhalesbot) - Free Telegram bot that DMs every fill (open, add, trim, close with PnL, liquidation) on up to 20 Hyperliquid wallets you add. Companion channel [t.me/kabalwhales](https://t.me/kabalwhales) posts large Hyperliquid perp moves live.
+
 ### X/Twitter Accounts
 
 - [Omnia.hl](https://x.com/0xOmnia)
