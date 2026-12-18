@@ -52,6 +52,8 @@
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
 
+- [Alpha Journey](https://alphajourney.app/?utm_source=awesome-hl&utm_medium=listing&utm_campaign=sprint-w48) - Trading journal that syncs Hyperliquid by wallet address and flags revenge trades and tilt. Free plan.
+
 ### X/Twitter Accounts
 
 - [Omnia.hl](https://x.com/0xOmnia)
