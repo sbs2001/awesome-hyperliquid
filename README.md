@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [veX](https://ve.exchange/) - Marketplace for veNFTs, the locked vote-escrow positions of ve(3,3) exchanges. Buy and sell Kittenswap, Hybra and Nest Exchange positions on HyperEVM.
 
 ## Contribute
 
