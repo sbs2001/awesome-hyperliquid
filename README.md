@@ -51,6 +51,7 @@
 - [TrueHold](https://www.truehold.xyz/track/hyperliquid) - Portfolio tracker that reads Hyperliquid positions and P&L by wallet address, next to other wallets and exchange accounts.
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
+- [Reflekt](https://reflekt.trade/) - AI review of your Hyperliquid (perps and spot), Binance and Bybit trades that shows where you lose money. Its AI, the Brain, reads your trades, positions, fees and execution, alerts you while a position is still open, and answers questions in the app or on Telegram. The review needs read-only access only (your wallet address on Hyperliquid). Also includes a trading Terminal, where Hyperliquid orders go through an agent wallet that can't withdraw. Early access with a waitlist.
 
 ### X/Twitter Accounts
 
