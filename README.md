@@ -77,6 +77,8 @@
 
 - [hl-builder-fees](https://github.com/Floatout/hl-builder-fees) - Zero-dependency TypeScript library for builder code fee math: `f` unit conversions, per-product caps (perps, spot, HIP-3, HIP-4), asset id classification, exact BigInt fee and split calculations. MIT, on npm.
 
+- [SypherScore / Vesper MCP & Funding API](https://github.com/sdsaw3/vesper-sypherscore-mcp) - Open-source (MIT) read-only MCP server and public REST API (`sypherscore.com/api/funding`) comparing live perpetual funding rates across Hyperliquid (including HIP-3 stock/metal markets) and 28 other DEX/CEX venues, plus open-source delta-neutral cost calculators. No API key required.
+
 ### Projects
 - [Rage](https://www.rage.trade/)
 - [HyBridge](https://x.com/HyBridgeHL)
