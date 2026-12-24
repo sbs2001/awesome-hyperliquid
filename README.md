@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [DarkTrade](https://darktrade.ai/copy-trading) - Copy one open trade or a tracked whale's future trades on your own Hyperliquid account, with a trade-only key that can't withdraw.
 
 ## Contribute
 
