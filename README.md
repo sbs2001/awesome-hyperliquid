@@ -52,6 +52,8 @@
 
 - [Hyperliquid builder fees report](https://floatout.xyz/hyperliquid-builder-revenue) - Daily gross USDC builder fees split by perps, HIP-3, HIP-4 and spot, with daily builder address counts, scanned from node fill data. CSV and JSON downloads, per-day source hashes, CC BY 4.0.
 
+- [HyperTape](https://hypertape.tgharbor.fyi/) - Copyability-filtered Hyperliquid smart-money leaderboard (60 Swing/Intraday wallets, HFT noise filtered out), non-custodial copy-trading web app + MIT CLI, free JSON feed, and Telegram alerts.
+
 ### X/Twitter Accounts
 
 - [Omnia.hl](https://x.com/0xOmnia)
