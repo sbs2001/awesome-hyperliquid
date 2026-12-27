@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [Chasr](https://chasr.trade/) - Web app to copy or fade Hyperliquid traders from your own account, with a free demo.
 
 ## Contribute
 
