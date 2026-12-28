@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [Feel.cash](https://docs.feel.cash/perps/perps) - Stocks app for web, iOS and Android that shows tokenized stocks and lets users go long or short on supported companies with Hyperliquid stock perps.
 
 ## Contribute
 
