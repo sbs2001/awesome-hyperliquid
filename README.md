@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [Mira](https://mirafinance.xyz/) - AI-first on-chain intelligence platform for Hyperliquid. It finds traders with repeatable edge and turns them into strategies you can build into a portfolio from your own account, with risk controls.
 
 ## Contribute
 
