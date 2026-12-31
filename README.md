@@ -76,6 +76,7 @@
 - [Vextorium](https://vextorium.com) - Pay-per-call Hyperliquid data for bots and AI agents: liquidation map of large accounts, whale positions, funding history, basis, vaults and markets, paid per call in USDC via x402 (no API key). Open-source Python client with a freqtrade helper: [vextorium-python](https://github.com/bru1noia/vextorium-python).
 
 - [hl-builder-fees](https://github.com/Floatout/hl-builder-fees) - Zero-dependency TypeScript library for builder code fee math: `f` unit conversions, per-product caps (perps, spot, HIP-3, HIP-4), asset id classification, exact BigInt fee and split calculations. MIT, on npm.
+- [Sardaukar Data](https://sardaukar.ai/datasets/hyperliquid-hip4/) - Historical Hyperliquid Parquet archives covering HIP-4 outcomes (live capture plus Day-1 settled outcomes), HIP-3 builder perps (1s asset_ctxs and funding history), main-dex perps, and spot, paired with an MIT Python L2 replayer ([preddata-sdk](https://github.com/sardaukardsb/preddata-sdk)). Keyless 1st-of-month samples; full history requires a paid plan.
 
 ### Projects
 - [Rage](https://www.rage.trade/)
