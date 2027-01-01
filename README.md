@@ -31,6 +31,7 @@
 
 - [Dune](https://dune.com/mogie/hyperliquid-flows)
 - [DefiLlama](https://defillama.com/chain/Hyperliquid)
+- [ArbTide](https://arbtide.com/exchanges/hyperliquid) - Hyperliquid funding rates and prices compared with 34 other exchanges, with spreads after taker fees. Free to browse, full data on Pro.
 - [HyperAlerts](https://hyperliquid.tv/) - Free real-time Hyperliquid alerts and analytics for prices, funding, open interest, volume, wallets, large trades, news, HIP-3 earnings, and market hours.
 - [OpenChainBench](https://openchainbench.com/hyperliquid) - Open live benchmarks of Hyperliquid infrastructure: builder revenue across 104 frontends, HIP-3 deployer fees, perp costs. Public Prometheus, data CC-BY-4.0
 - [perp.wiki](https://perp.wiki) - Hyperliquid ecosystem directory and live market data: funding rates, OI, volume, token listings, and protocol comparisons
