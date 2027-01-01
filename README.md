@@ -87,6 +87,7 @@
 
 
 - [Floatout](https://floatout.xyz/) - Launch a branded, non-custodial Hyperliquid trading site with perps and HIP-4 prediction markets, no code needed. The site earns builder-code fees.
+- [Zifra](https://zifra.ai/) - Self-custodial iPhone wallet with swaps, Hyperliquid perps and AI chat, in open TestFlight beta.
 
 ## Contribute
 
